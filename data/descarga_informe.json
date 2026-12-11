@@ -16,7 +16,7 @@
    {
     "mes": "2026-02",
     "url": "https://www.municipalidaddecodegua.cl/municipalidaddecodegua.cl/public/municipalidad/transparencia/archivos/obras/Documentaci%C3%B3n%20L.G.U.C._compressed.pdf",
-    "motivo": "URLError: <urlopen error timed out>"
+    "motivo": "la respuesta no es un PDF (¿requiere iniciar sesión o es imagen/Word?)"
    }
   ]
  },
